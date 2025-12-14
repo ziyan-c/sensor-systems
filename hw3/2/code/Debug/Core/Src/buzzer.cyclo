@@ -1,0 +1,6 @@
+../Core/Src/buzzer.c:13:6:buzzer_initialize	1
+../Core/Src/buzzer.c:21:6:buzzer_set_frequency	6
+../Core/Src/buzzer.c:67:6:buzzer_restore_loudness	1
+../Core/Src/buzzer.c:73:6:buzzer_mute	1
+../Core/Src/buzzer.c:78:6:buzzer_play_note	1
+../Core/Src/buzzer.c:90:6:buzzer_play_song	3

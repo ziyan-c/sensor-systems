@@ -1,0 +1,16 @@
+../Core/Src/main.c:99:13:i2c_reg_write	32	static
+../Core/Src/main.c:104:13:i2c_reg_read	32	static
+../Core/Src/main.c:110:13:lis2de_is_correct_device	16	static
+../Core/Src/main.c:121:13:lis2de_init	8	static
+../Core/Src/main.c:134:13:lis2de_read_g	32	static
+../Core/Src/main.c:156:13:uart_transmit	16	static
+../Core/Src/main.c:169:5:main	160	static
+../Core/Src/main.c:245:6:SystemClock_Config	88	static
+../Core/Src/main.c:292:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:353:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:387:13:MX_TIM2_Init	32	static
+../Core/Src/main.c:432:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:465:13:MX_USART6_UART_Init	8	static
+../Core/Src/main.c:496:13:MX_DMA_Init	16	static
+../Core/Src/main.c:521:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:578:6:Error_Handler	4	static,ignoring_inline_asm

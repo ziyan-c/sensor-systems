@@ -1,0 +1,5 @@
+../Core/Src/song_player_state_machine.c:21:6:spsm_init	1
+../Core/Src/song_player_state_machine.c:30:24:calculate_gap_ms	1
+../Core/Src/song_player_state_machine.c:34:6:spsm_start	4
+../Core/Src/song_player_state_machine.c:63:6:spsm_is_busy	1
+../Core/Src/song_player_state_machine.c:67:6:spsm_on_tick_1ms	9

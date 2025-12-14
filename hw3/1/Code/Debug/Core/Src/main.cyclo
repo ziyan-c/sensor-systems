@@ -1,0 +1,13 @@
+../Core/Src/main.c:95:13:lcd_show_current_line	2
+../Core/Src/main.c:109:13:line_reset	1
+../Core/Src/main.c:114:6:HAL_UART_RxCpltCallback	7
+../Core/Src/main.c:142:6:HAL_ADC_ConvCpltCallback	2
+../Core/Src/main.c:160:5:main	4
+../Core/Src/main.c:246:6:SystemClock_Config	3
+../Core/Src/main.c:293:13:MX_ADC1_Init	3
+../Core/Src/main.c:345:13:MX_TIM1_Init	7
+../Core/Src/main.c:420:13:MX_TIM2_Init	4
+../Core/Src/main.c:465:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:498:13:MX_GPIO_Init	1
+../Core/Src/main.c:557:6:HAL_GPIO_EXTI_Callback	2
+../Core/Src/main.c:571:6:Error_Handler	1

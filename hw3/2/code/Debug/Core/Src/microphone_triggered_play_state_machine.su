@@ -1,0 +1,8 @@
+../Drivers/CMSIS/Include/core_cm4.h:1775:22:__NVIC_ClearPendingIRQ	16	static
+../Core/Src/microphone_triggered_play_state_machine.c:19:6:mtpsm_init	4	static
+../Core/Src/microphone_triggered_play_state_machine.c:24:6:mtpsm_on_exti	16	static
+../Core/Src/microphone_triggered_play_state_machine.c:42:6:mtpsm_step	8	static
+../Core/Src/microphone_triggered_play_state_machine.c:91:30:mtpsm_get_state	4	static
+../Core/Src/microphone_triggered_play_state_machine.c:95:6:mtpsm_microphone_disable_irq	8	static
+../Core/Src/microphone_triggered_play_state_machine.c:101:6:mtpsm_microphone_enable_irq	8	static
+../Core/Src/microphone_triggered_play_state_machine.c:108:6:mtpsm_on_tick_1ms	8	static
